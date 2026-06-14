@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Untuk Awak 💖</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            background-color: #fff0f5; 
+            background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23f472b6' fill-opacity='0.25' font-family='Arial' font-size='16' text-anchor='middle'%3E%3Ctext x='20' y='25'%3E%E2%99%A5%3C/text%3E%3Ctext x='60' y='65'%3E%E2%99%A5%3C/text%3E%3Ctext x='60' y='25'%3E%E2%9C%A8%3C/text%3E%3Ctext x='20' y='65'%3E%E2%9C%A8%3C/text%3E%3Ctext x='40' y='45'%3E%E2%9C%BF%3C/text%3E%3C/g%3E%3C/svg%3E");
+            font-family: 'Quicksand', sans-serif;
+            color: #831843;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* Guna dvh supaya ngam-ngam dengan skrin fon tanpa melompat */
+            height: 100vh;
+            height: 100dvh; 
+            -webkit-tap-highlight-color: transparent; /* Buang efek kotak biru bila tap kat fon */
+        }
+
+        /* =========================================
+           SKRIN AWAL (Wajib ada untuk lepaskan lagu)
+           ========================================= */
+        #skrin-mula {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(255, 240, 245, 0.85);
+            backdrop-filter: blur(8px);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 100;
+            transition: opacity 1s ease;
+            cursor: pointer;
+        }
+
+        .kad-mula {
+            background: white;
+            padding: 30px 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(244, 114, 182, 0.3);
+            text-align: center;
+            border: 2px solid #fbcfe8;
+            animation: float 3s ease-in-out infinite;
+            width: 85%;
+            max-width: 350px;
+        }
+
+        .tajuk-mula {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            color: #be185d;
+            margin-bottom: 10px;
+        }
+
+        .ikon-klik {
+            font-size: 2.5rem;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        /* =========================================
+           KANDUNGAN UTAMA (GIF & Lirik)
+           ========================================= */
+        #kandungan-utama {
+            display: none; 
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            width: 90%;
+            max-width: 400px;
+            text-align: center;
+            opacity: 0;
+            transition: opacity 1.5s ease;
+            z-index: 10;
+        }
+
+        .gif-frame {
+            background: white;
+            padding: 15px;
+            border-radius: 15px;
+            box-shadow: 0 15px 35px rgba(244, 114, 182, 0.3);
+            margin-bottom: 30px;
+            border: 1px solid #fce7f3;
+        }
+
+        .gif-comel {
+            width: 160px; /* Dikecilkan sikit supaya balance kat fon */
+            border-radius: 10px;
+            display: block;
+        }
+
+        .lirik-container {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            padding: 20px 15px;
+            border-radius: 15px;
+            width: 100%;
+            height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 25px rgba(244, 114, 182, 0.2);
+            border: 1px solid #fbcfe8;
+        }
+
+        .baris-lirik {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 1.3rem; /* Saiz ngam untuk fon */
+            font-weight: 600;
+            color: #9d174d;
+            text-align: center;
+            line-height: 1.4;
+        }
+
+        .kursor {
+            display: inline-block;
+            width: 3px;
+            background-color: #9d174d;
+            animation: blink 0.8s infinite;
+            margin-left: 2px;
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div id="skrin-mula" onclick="mulakanWebsite()">
+        <div class="kad-mula">
+            <div class="tajuk-mula">Kamuu.....ni ada sesuatu untuk kamu...</div>
+            <div class="ikon-klik">✨💖👆</div>
+            <div style="font-size: 0.9rem; margin-top: 10px; color: #f472b6;">Cuba click hehe</div>
+        </div>
+    </div>
+
+    <div id="kandungan-utama">
+        <div class="gif-frame">
+            <img src="lari.gif" alt="GIF Comel" class="gif-comel">
+        </div>
+
+        <div class="lirik-container">
+            <div class="baris-lirik" id="teks-lirik"></div>
+        </div>
+    </div>
+
+    <audio id="bg-lagu" src="lagu.mp3"></audio>
+
+    <script>
+        const senaraiLirik = [
+            { masa: 0, teks: "Kamu...lagu ni khas tau <3..." },
+            { masa: 6, teks: "Mesti kamu fikir macam tengok kat youtube kan" },
+            { masa: 15, teks: "Enjoy tau lagu ni...hehe" },
+            { masa: 21, teks: "Pertama kali aku bertemu" },
+            { masa: 27, teks: "Seorang gadis seperti dirimu" },
+            { masa: 33, teks: "Senyum tawamu riak wajahmu" },
+            { masa: 40, teks: "Sungguh ayuu..." },
+            { masa: 45, teks: "Andaiku ingin berterus terang padamu" },
+            { masa: 51, teks: "Adakah engkau mahu menerimaku" },
+            { masa: 57, teks: "Kerna engkau tak pernah mengenaliku" },
+            { masa: 64, teks: "Ini kali pertama kita bertemu....." },
+            { masa: 75, teks: "Jika memang kau tercipta untukku" },
+            { masa: 82, teks: "Maka izinkan aku mengenalmu" },
+            { masa: 88, teks: "Izinkanlah aku menjadi" },
+            { masa: 92, teks: "Sebahagian hidupmu...." },
+            { masa: 101, teks: "Dan aku berharap" },
+            { masa: 105, teks: "Semoga kali ini akan menjadi" },
+            { masa: 112, teks: "Cinta yaaaang sejati....." },
+            { masa: 119, teks: "Oh sayang....." },
+            { masa: 125, teks: "....." },
+            { masa: 149, teks: "Jika memang kau tercipta untukku" },
+            { masa: 155, teks: "Maka izinkan aku mengenalmu" },
+            { masa: 161, teks: "Izinkanlah aku menjadi" },
+            { masa: 166, teks: "Sebahagian hidupmu...." },
+            { masa: 175, teks: "Dan aku berharap" },
+            { masa: 179, teks: "Semoga kali ini akan menjadi" },
+            { masa: 185, teks: "Cinta yaaaang sejati....." },
+            { masa: 192, teks: "Oh sayang....." },
+            { masa: 198, teks: "Cinta yaaaang sejati....." },
+            { masa: 204, teks: "Oh sayang....." }
+        ];
+
+        let lirikSekarang = -1;
+        let lagu = document.getElementById("bg-lagu");
+        let teksLirik = document.getElementById("teks-lirik");
+        let memoriTaip;
+
+        function mulakanWebsite() {
+            lagu.play();
+
+            let skrinMula = document.getElementById('skrin-mula');
+            let kandungan = document.getElementById('kandungan-utama');
+
+            skrinMula.style.opacity = '0';
+
+            setTimeout(() => {
+                skrinMula.style.display = 'none';
+                kandungan.style.display = 'flex';
+                
+                setTimeout(() => {
+                    kandungan.style.opacity = '1';
+                }, 50);
+            }, 1000);
+
+            setInterval(kemaskiniLirik, 100); 
+        }
+
+        function kemaskiniLirik() {
+            let masaSemasa = lagu.currentTime;
+
+            let lirikSepatutnya = -1;
+            for (let i = 0; i < senaraiLirik.length; i++) {
+                if (masaSemasa >= senaraiLirik[i].masa) {
+                    lirikSepatutnya = i;
+                }
+            }
+
+            if (lirikSepatutnya !== -1 && lirikSepatutnya !== lirikSekarang) {
+                lirikSekarang = lirikSepatutnya;
+                
+                clearTimeout(memoriTaip); 
+                
+                let ayatBaru = senaraiLirik[lirikSekarang].teks;
+                taipHuruf(ayatBaru, 0);
+            }
+        }
+
+        function taipHuruf(ayat, i) {
+            if (i < ayat.length) {
+                teksLirik.innerHTML = ayat.substring(0, i + 1) + '<span class="kursor"></span>';
+                memoriTaip = setTimeout(() => taipHuruf(ayat, i + 1), 120);
+            } else {
+                teksLirik.innerHTML = ayat + '<span class="kursor"></span>';
+            }
+        }
+    </script>
+
+</body>
+</html>
